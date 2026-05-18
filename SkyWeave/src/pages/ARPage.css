@@ -1,0 +1,241 @@
+.ar-page {
+  min-height: calc(100vh - 60px);
+}
+
+/* AR Menu */
+.ar-menu {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.ar-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.ar-header svg {
+  color: #2563eb;
+  margin-bottom: 1rem;
+}
+
+.ar-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.ar-header p {
+  color: #6b7280;
+  font-size: 1.1rem;
+}
+
+/* Trail Selection */
+.trail-selection {
+  margin-bottom: 2rem;
+}
+
+.trail-selection h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.trail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.trail-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.trail-card:hover {
+  border-color: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.trail-card.selected {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.trail-card svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.trail-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.trail-info p {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* Start Button */
+.start-ar-btn {
+  width: 100%;
+  padding: 1.25rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background 0.2s;
+}
+
+.start-ar-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.start-ar-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* AR View */
+.ar-view {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 60px);
+  overflow: hidden;
+}
+
+.ar-camera {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ar-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+.ar-overlay > * {
+  pointer-events: auto;
+}
+
+/* AR Header Bar */
+.ar-header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  color: white;
+}
+
+.trail-name {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.stop-btn {
+  padding: 0.5rem 1.25rem;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* AR Waypoint */
+.ar-waypoint {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 16px;
+  color: white;
+}
+
+.ar-waypoint svg {
+  color: #3b82f6;
+  margin-bottom: 0.5rem;
+}
+
+.ar-waypoint p {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.ar-waypoint .distance {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #2563eb;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+/* AR Alerts */
+.ar-alerts {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 3rem);
+  max-width: 500px;
+}
+
+.alert {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  color: white;
+  border-left: 4px solid #3b82f6;
+}
+
+.alert svg {
+  color: #3b82f6;
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ar-menu {
+    padding: 2rem 1rem;
+  }
+
+  .ar-header h1 {
+    font-size: 2rem;
+  }
+
+  .ar-waypoint {
+    padding: 1.5rem;
+  }
+}
