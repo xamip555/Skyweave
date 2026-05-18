@@ -1,0 +1,5 @@
+train: datasets/trial/train/images
+val: datasets/trial/val/images
+
+nc: 1
+names: ['Landslide']
